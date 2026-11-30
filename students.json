@@ -2,7 +2,7 @@
     {
         "name": "Amarjith Manjoo",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "greenh2",
+        "domain": "",
         "domainLabel": "Green H₂ & Clean Tech",
         "thesis": "Concept development and Model based evaluation of Thermochemical Valorization Pathways for biogenic residual streams from tobacco plants",
         "skills": "MATLAB, Aspen HYSYS, TGA, SEM-EDS, XRD",
@@ -160,12 +160,12 @@
         "degree": "M.Tech Fuel & Energy Engg.",
         "domain": "Solar & Bio-energy",
         "domainLabel": "Solar, Bio-char, CFD, LCA",
-        "thesis": "Unstructured Data Extraction & Processing / ETL pipeline development",
+        "thesis": "Evaluating Novel Collector Reagents for Non-Coking Coal Beneficiation",
         "skills": "CFD, Python, SQL, PySpark, Databricks,Life Cycle Assesment, ESG reporting, Machine Learning",
         "email": "sarkarr1617@gmail.com",
         "gate": "GATE Qualified / IIT Dhanbad",
         "resume": "resumes/Rahul_Sarkar.pdf",
-        "image": "",
+        "image": "student_images/rahul_pto.png",
         "keywords": "rahul sarkar cfd data analytics process engineering"
     },
     {
