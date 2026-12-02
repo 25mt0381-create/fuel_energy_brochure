@@ -88,7 +88,7 @@
         "email": "abhijeetdev525@gmail.com",
         "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/lucky_dev.pdf",
-        "image": "student_images/lucky.jpeg",
+        "image": "student_images/Lucky.jpeg",
         "keywords": "lucky kumar dev cfd clean coal modelling solar bio-oil CCUS"
     },
     {
@@ -159,15 +159,15 @@
     {
         "name": "Sandeep Kumar",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "Green Hydrogen",
-        "domainLabel": "Biofuels & Bio-Refineries",
+        "domain": "CFD & Hyrdocyclone ",
+        "domainLabel": "Hydrocyclone, Multiphase Flow, Openfoam, ANSYS-Fluent",
         "thesis": "Criterion for the Onset of Air Core in a Hydrocyclone",
-        "skills": "Python, C++, MATLAB, SQL, ANSYS Fluent, OpenFOAM, Life Cycle Assessment (LCA)",
+        "skills": "Python, MATLAB, SQL, ANSYS Fluent, OpenFOAM, Coal",
         "email": "25MT0461@iitism.ac.in",
         "gate": "B.Tech Mining GATE Qualified",
         "resume": "resumes/sandeep_resume_ism.pdf",
         "image": "student_images/sandeep.jpeg",
-        "keywords": "sandeep kumar lignocellulosic biomass pyrolysis liquid fuels gc-ms ftir bio-refineries"
+        "keywords": "sandeep kumar cfd Openfoam ansysfluent multiphase flow"
     },
     {
         "name": "Saurav Anand",
