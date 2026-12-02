@@ -3,14 +3,14 @@
         "name": "Amarjith Manjoo",
         "degree": "M.Tech Fuel & Energy Engg.",
         "domain": "",
-        "domainLabel": "Green H₂ & Clean Tech",
+        "domainLabel": "Biomass, Pyrolysis Clean Energy",
         "thesis": "Concept development and Model based evaluation of Thermochemical Valorization Pathways for biogenic residual streams from tobacco plants",
-        "skills": "MATLAB, Aspen HYSYS, TGA, SEM-EDS, XRD",
+        "skills": "MATLAB, AspenPlus, TGA, SEM-EDS, XRD",
         "email": "manjooamarjith1628@gmail.com",
         "gate": "GATE Qualified / IIT Dhanbad",
         "resume": "resumes/Amarjit_resume.pdf",
-        "image": "",
-        "keywords": "amarjith manjoo green hydrogen biomass gasification aspen hysys chemical"
+        "image": "student_images/amarjit.jpeg",
+        "keywords": "amarjith manjoo  biomass gasification aspen+ chemical green hydrogen"
     },
     {
         "name": "Ankit Kumar",
@@ -25,19 +25,7 @@
         "image": "",
         "keywords": "ankit kumar petroleum refining crude distillation cdu aspen plus mechanical"
     },
-    {
-        "name": "Ankur Mondal",
-        "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "ccus",
-        "domainLabel": "CCUS & ESG Strategy",
-        "thesis": "IOT Based Smart Water Quality Monitoring System for Sustainable Mining practices in the Industry 4.0 Era",
-        "skills": "Auto CAD, SURPAC, Aspen Plus, Ansys, EDM, Chain Survey, Theodolite, Total Station",
-        "email": "ankurkumarmondal@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
-        "resume": "resumes/ankur_mondal.pdf",
-        "image": "",
-        "keywords": "ankur mondal ccus carbon capture lca esg openlca chemical"
-    },
+    
     {
         "name": "Girish Vastrakar",
         "degree": "M.Tech Fuel & Energy Engg.",
@@ -61,7 +49,7 @@
         "email": "25mt0211@iitism.ac.in",
         "gate": "GATE Qualified / IIT Dhanbad",
         "resume": "",
-        "image": "",
+        "image": "student_images/jairam.jpeg",
         "keywords": "jai ram vishwakarma hydrocracking catalyst kinetic modeling powder xrd petroleum"
     },
     {
@@ -87,7 +75,7 @@
         "email": "25MT0247@iitism.ac.in",
         "gate": "GATE Qualified / IIT Dhanbad",
         "resume": "resumes/kumar_aayush.pdf",
-        "image": "",
+        "image": "student_images/aayush.jpeg",
         "keywords": "kumar aayush energy audit process optimization thermal power aspen plus matlab"
     },
     {
@@ -204,7 +192,7 @@
         "email": "25MT0603@iitism.ac.in",
         "gate": "GATE Qualified / IIT Dhanbad",
         "resume": "resumes/utkarsh_kumar_dubey.pdf",
-        "image": "",
+        "image": "student_images/utkarsh.jpeg",
         "keywords": "utkarsh kumar dubey waste to energy catalytic co-pyrolysis biomass plastic kinetic modeling thermogravimetric analysis wte"
     },
     {
