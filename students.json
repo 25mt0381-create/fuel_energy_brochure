@@ -2,12 +2,12 @@
     {
         "name": "Amarjith Manjoo",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "",
+        "domain": "BioEnergy & Research",
         "domainLabel": "Biomass, Pyrolysis Clean Energy",
         "thesis": "Concept development and Model based evaluation of Thermochemical Valorization Pathways for biogenic residual streams from tobacco plants",
         "skills": "MATLAB, AspenPlus, TGA, SEM-EDS, XRD",
         "email": "manjooamarjith1628@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Chemical GATE Qualified",
         "resume": "resumes/Amarjit_resume.pdf",
         "image": "student_images/amarjit.jpeg",
         "keywords": "amarjith manjoo  biomass gasification aspen+ chemical green hydrogen"
@@ -15,15 +15,15 @@
     {
         "name": "Ankit Kumar",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "oilgas",
+        "domain": "Coal, Clean Energy, BioMass Blending",
         "domainLabel": "Refining & Downstream",
         "thesis": "Co-Gasification of Coal and Biomass for Hydrogen-Rich Syngas Production",
         "skills": "Fuel Technology, Coal & Biomass Energy, Biofuels, Liquid & Gaseous Fuels, Coal Beneficiation, Mineral Processing, CFD, Process Simulation, LCA, MS Excel, Google Sheets",
         "email": "ankitvishwakarma9576@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mining GATE Qualified",
         "resume": "resumes/ankit kumar.pdf",
-        "image": "",
-        "keywords": "ankit kumar petroleum refining crude distillation cdu aspen plus mechanical"
+        "image": "student_images/ankit.jpeg",
+        "keywords": "ankit kumar gasification cofiring blending coal biomass"
     },
     
     {
@@ -34,7 +34,7 @@
         "thesis": "Evaluation of biochar energy output and carbon credit certification",
         "skills": "Python, SQL, Database Design, Statistical Modeling, Power BI, Excel, Carbon Markets & Credits, Proximate Analysis",
         "email": "girishvastrakar@outlook.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mining GATE Qualified",
         "resume": "resumes/Girish.pdf",
         "image": "",
         "keywords": "girish vastrakar cfd fluent fuel cell electrolyzer pem comsol mechanical"
@@ -42,12 +42,12 @@
     {
         "name": "Jai Ram Vishwakarma",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "oilgas",
-        "domainLabel": "Catalysis & Hydroprocessing",
+        "domain": "Coal & BioMass",
+        "domainLabel": "Bio-Mass, Pyrolysis, Blending, Fuel-Characterization, Co-firing ",
         "thesis": "Synthesis and Kinetic Modeling of Catalysts for Hydrocracking",
-        "skills": "Hydrocracking, Kinetic Modeling, Powder XRD",
+        "skills": "Prozimate, Ultimate Analysis, TGA, Kinetic-Modelling",
         "email": "25mt0211@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mining GATE Qualified",
         "resume": "",
         "image": "student_images/jairam.jpeg",
         "keywords": "jai ram vishwakarma hydrocracking catalyst kinetic modeling powder xrd petroleum"
@@ -55,51 +55,51 @@
     {
         "name": "Kamesh Rautiya",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "greenh2",
-        "domainLabel": "Biofuels & SAF Aviation",
-        "thesis": "Process Optimization of Sustainable Aviation Fuel (SAF) via HVO",
-        "skills": "SAF Aviation Fuel, Hydrotreating, Aspen HYSYS",
+        "domain": "Floth Flotation & AI",
+        "domainLabel": "Full-Stack, AI, Data Analysis",
+        "thesis": "Optimization of Coal Flotation Parameters",
+        "skills": "Python, Java, C++, Docker,ReactJS, NodeJS, Full-Stack ",
         "email": "25mt0223@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
-        "resume": "",
-        "image": "",
-        "keywords": "kamesh rautiya biofuels hydrotreated vegetable oil hvo SAF aviation fuel"
+        "gate": "B.Tech Mining GATE Qualified",
+        "resume": "resumes/kamesh.pdf",
+        "image": "student_images/kamesh.jpeg",
+        "keywords": "kamesh rautiya Python Java C++ Docker ReactJS NodeJS Full-Stack"
     },
     {
         "name": "Kumar Aayush",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "modeling",
+        "domain": "CFD Modeling",
         "domainLabel": "Process Simulation & Analytics",
         "thesis": "CFD Simulation of Coal–Biomass Co-Firing and Temperature Distribution in a Boiler",
         "skills": "ANSYS Fluent, MATLAB, Life Cycle Assesment (LCA), SolidWorks, Python, Thermodynamics, CFD, Heat Transfer",
         "email": "25MT0247@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/kumar_aayush.pdf",
         "image": "student_images/aayush.jpeg",
-        "keywords": "kumar aayush energy audit process optimization thermal power aspen plus matlab"
+        "keywords": "kumar aayush cfd process optimization thermal power aspen plus matlab"
     },
     {
         "name": "Lucky Kumar Dev",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "ccus",
-        "domainLabel": "Industrial Emission Control",
-        "thesis": "Global Energy Market Analytics: Python–SQL Pipeline & Power BI Dashboard",
-        "skills": "Python, SQL, Power BI, Excel, CFD, FVM, MATLAB, AutoCAD, Statistical Analysis, Forecasting, Machine Learning",
+        "domain": "Clean Coal & CCUS",
+        "domainLabel": "Clean Coal, Solar, CFD,CCUS ",
+        "thesis": "Bio-Oil as a Sustainable Collector in Froth Flotation",
+        "skills": "Python, Excel, CFD, MATLAB, AutoCAD, Statistical Analysis, SigmaPlot",
         "email": "abhijeetdev525@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/lucky_dev.pdf",
-        "image": "",
-        "keywords": "lucky kumar dev fgd flue gas desulfurization emission control tga dsc"
+        "image": "student_images/lucky.jpeg",
+        "keywords": "lucky kumar dev cfd clean coal modelling solar bio-oil CCUS"
     },
     {
         "name": "Md Riyaul Haque",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "oilgas",
+        "domain": "Oil & Gas",
         "domainLabel": "Natural Gas Processing",
         "thesis": "Comparative Experimental Investigation of Rice Husk and Sawdust Pyrolysis",
-        "skills": "Aspen Plus, MATLAB, CFD, AutoCAD, MS Excel, C Programming, QA/QC, ASNT Level-II, NDT, HVAC, MEP",
+        "skills": "Aspen Plus, MATLAB, CFD, AutoCAD, MS Excel, C Programming, QA/QC, ASNT Level-II, NDT, Oil & gas, power plant",
         "email": "Riyaul95@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/md_riyaul_haque.pdf",
         "image": "student_images/riyaul.png",
         "keywords": "md riyaul haque fuel energy engineering clean energy hydrogen production reforming biomass pyrolysis biochar thermochemical conversion process modeling aspen plus matlab cfd"
@@ -107,12 +107,12 @@
     {
         "name": "Moh Irshad",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "greenh2",
+        "domain": "Green Hydrogen & Simulation",
         "domainLabel": "Green H₂ & Fuel Cells",
         "thesis": "Comparative Analysis of Hydrogen Production Pathways Using Aspen Plus",
-        "skills": "Aspen Plus, Process Simulation, Python, MATLAB, AutoCAD, Mass & Energy Balances, Exergy Analysis",
+        "skills": "Aspen Plus, Process Simulation, Python, MATLAB, Mass & Energy Balances, Exergy Analysis",
         "email": "mohdirshadsscemining@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mining GATE Qualified",
         "resume": "resumes/moh_irshad.pdf",
         "image": "",
         "keywords": "moh irshad green hydrogen fuel cells electrodes alkaline electrolysis"
@@ -120,15 +120,15 @@
     {
         "name": "Piyush Kumar",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "bioenergy",
+        "domain": "Bio-Energy & Solar",
         "domainLabel": "Thermochemical Processing & Combustion Kinetics",
         "thesis": "Evaluating devolatilization, char burnout, and reaction kinetics of raw vs. torrefied biomass co-fired with pulverized coal",
         "skills": "Python, SOLIDWORK, MATLAB, VISUAL STUDIO CODE, TOC, TGA",
         "email": "25MT0338@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/piyush_kumar.pdf",
         "image": "student_images/piyush.jpeg",
-        "keywords": "piyush kumar bioenergy thermochemical processing combustion kinetics biomass coal co-firing torrefaction tga python matlab solidworks"
+        "keywords": "piyush kumar bioenergy thermochemical processing combustion kinetics biomass coal co-firing torrefaction tga python matlab solidworks, solar"
     },
     {
         "name": "Rahul",
@@ -138,7 +138,7 @@
         "thesis": "Hydrodynamics Studies of a Magnetically assisted Vibrating Gas Fluidized Bed based Novel Method for Dry Beneficiation of Coal",
         "skills": "Python, AutoCAD, CATIA v5, Ansys Fluent, LabVIEW, Computational Fluid Dynamics",
         "email": "25mt0375@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/Rahul_25MT0375.pdf",
         "image": "student_images/Rahul.jpeg",
         "keywords": "rahul cfd coal dry beneficiation fluidized bed ansys fluent autocad sustainability"
@@ -146,15 +146,15 @@
     {
         "name": "Rahul Sarkar",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "Solar & Bio-energy",
-        "domainLabel": "Solar, Bio-char, CFD, LCA",
+        "domain": "Solar & Clean Coal Technology",
+        "domainLabel": "Solar, Bio-char, Pyrolysis, CFD, LCA",
         "thesis": "Evaluating Novel Collector Reagents for Non-Coking Coal Beneficiation",
         "skills": "CFD, Python, SQL, PySpark, Databricks,Life Cycle Assesment, ESG reporting, Machine Learning",
         "email": "sarkarr1617@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/Rahul_Sarkar.pdf",
         "image": "student_images/rahul_pto.png",
-        "keywords": "rahul sarkar cfd data analytics process engineering"
+        "keywords": "rahul sarkar cfd data analytics process engineering clean coal gasification ansys data engineering"
     },
     {
         "name": "Sandeep Kumar",
@@ -164,7 +164,7 @@
         "thesis": "Criterion for the Onset of Air Core in a Hydrocyclone",
         "skills": "Python, C++, MATLAB, SQL, ANSYS Fluent, OpenFOAM, Life Cycle Assessment (LCA)",
         "email": "25MT0461@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mining GATE Qualified",
         "resume": "resumes/sandeep_resume_ism.pdf",
         "image": "student_images/sandeep.jpeg",
         "keywords": "sandeep kumar lignocellulosic biomass pyrolysis liquid fuels gc-ms ftir bio-refineries"
@@ -177,7 +177,7 @@
         "thesis": "Production of hydrogen rich gas from catalytic co-gasification of waste biomass and plastic",
         "skills": "Python, Microsoft Office, Aspen Plus, JupyterLab, Ansys Fluent",
         "email": "25mt0483@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/Saurav_Anand_Resume.pdf",
         "image": "student_images/saurav.png",
         "keywords": "saurav anand dynamic simulation process control distillation columns aspen dynamics"
@@ -185,12 +185,12 @@
     {
         "name": "Utkarsh Kumar Dubey",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "wte",
-        "domainLabel": "Waste-to-Energy",
-        "thesis": "Assessment of Noise and Dust pollution at an Opencast Iron Ore Mine",
-        "skills": "Microsoft Office, Python, C-Programming",
+        "domain": "Waste-to-Energy & Kinetic Modelling",
+        "domainLabel": "Waste-to-Energy, Kinetic Modelling, Co-Pyrolysis",
+        "thesis": "Kinetic and Synergistic Analysis of Catalytic Co-Pyrolysis of Biomass and Plastic",
+        "skills": "Microsoft Office, Python, C-Programming, TGA, Kinetic Modelling, Co-Pyrolysis, TGA, VS-Code",
         "email": "25MT0603@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mining GATE Qualified",
         "resume": "resumes/utkarsh_kumar_dubey.pdf",
         "image": "student_images/utkarsh.jpeg",
         "keywords": "utkarsh kumar dubey waste to energy catalytic co-pyrolysis biomass plastic kinetic modeling thermogravimetric analysis wte"
@@ -198,12 +198,12 @@
     {
         "name": "Utsav Kumar Ranjan",
         "degree": "M.Tech Fuel & Energy Engg.",
-        "domain": "wte",
+        "domain": "Waste-to-Energy",
         "domainLabel": "Waste-to-Energy, Hydrogen Production",
         "thesis": "Comparative analysis of Rectangular and Elliptical fins in ANSYS",
         "skills": "ANSYS, MS EXCEL, MS POWERPOINT",
         "email": "u.ranjan225@gmail.com",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/utsav_rajan.pdf",
         "image": "student_images/utsav.jpeg",
         "keywords": "utsav kumar ranjan waste to energy wte hydrogen production biomass valorisation functional carbon gasification pyrolysis ansys cfd lca"
@@ -216,7 +216,7 @@
         "thesis": "FJH Synthesis of MoO3-Graphene and V2O5-Graphene Hybrid Nanocomposites for High-Performance Supercapacitors",
         "skills": "C, C++, Latex, Matlab, ANSYS-FLUENT, Origin, COMSOL, RAMAN SPECTROSCOPY, XRD, TEM, SEM, XPS, BET, FJH",
         "email": "25mt0635@iitism.ac.in",
-        "gate": "GATE Qualified / IIT Dhanbad",
+        "gate": "B.Tech Mechanical GATE Qualified",
         "resume": "resumes/yogesh_kumar.pdf",
         "image": "student_images/yogesh.jpeg",
         "keywords": "yogesh kumar energy storage supercapacitors metal oxide graphene flash joule heating raman spectroscopy sem tem bet xps ftir materials characterization"
